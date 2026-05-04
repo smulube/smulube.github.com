@@ -1,0 +1,34 @@
+baseURL = "https://smulube.github.io/"
+locale = "en-gb"
+title = "Sam Mulube"
+theme = "PaperMod"
+paginate = 10
+
+[params]
+env = "production"
+author = "Sam Mulube"
+defaultTheme = "auto"
+ShowReadingTime = true
+ShowPostNavLinks = true
+ShowBreadCrumbs = false
+ShowCodeCopyButtons = true
+
+[params.homeInfoParams]
+Title = "Sam Mulube"
+Content = "Software engineer. Writing about things I find interesting."
+
+[[params.socialIcons]]
+name = "github"
+url = "https://github.com/smulube"
+
+[menu]
+[[menu.main]]
+identifier = "posts"
+name = "Posts"
+url = "/posts/"
+weight = 10
+[[menu.main]]
+identifier = "about"
+name = "About"
+url = "/about/"
+weight = 20
